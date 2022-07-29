@@ -91,8 +91,3 @@ admin page can manage admins
 
 
 
-
-prepared by:
-Name: Hosna   F/name: Khanzada
-Name: Rohafza  F/name: kiramuddin
-
