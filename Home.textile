@@ -10,10 +10,27 @@ tbl_user: this table has 7 columns: id, first_name, last_name, email, phone, add
 
 the website includes:
 1- home page that has a search bar that able's the user to search for desired food this search bar is connected with database to get the food that are available.
-2- menu page that has foods for order if user likes a food to order their is a order now button with selection of it user get access to the page that user should declare the quantity of food and information about his self and select confirm order button to place order. information of order will be stored in the database.
-3-reservation page that has a form for reserve table this form needs user name, number, email, date of reservation and for how many persons that should be reserved.
-4- contact page has that contact number, email, and address of the restaurant.
-5-if the user is new the user needs to signup if the user has account then the user should login;.
+![Capture](https://user-images.githubusercontent.com/78663810/181766376-ccb785f2-daf0-42ed-a9e9-59a8e0239e2d.PNG)
+![Capture 9](https://user-images.githubusercontent.com/78663810/181766452-7ebf1b6a-52e5-4c6d-8b77-8396d7551ca9.PNG)
 
-this website include admin page that control website. this page has dashboard that include number of users, orders, canceled order, foods, revenue generated and more. we get access to this information through database.
-admin page able's to add food, admin, manages orders, reservations, and more.
+2- menu page that has foods for order if user likes a food to order their is a order now button with selection of it user get access to the page that user should declare the quantity of food and information about his self and select confirm order button to place order. information of order will be stored in the database.
+![Capture 1](https://user-images.githubusercontent.com/78663810/181766529-5e46dfe0-b02a-4117-9ba0-4b133fefe34a.PNG)
+![Capture 7](https://user-images.githubusercontent.com/78663810/181766569-d30b1b01-5921-4f97-95dd-bd800c62dcef.PNG)
+![Capture 8](https://user-images.githubusercontent.com/78663810/181766630-64baba02-58fe-4ef9-9299-5eccdd5077de.PNG)
+
+
+
+3-reservation page that has a form for reserve table this form needs user name, number, email, date of reservation and for how many persons that should be reserved.
+![Capture 10](https://user-images.githubusercontent.com/78663810/181767013-5add2cb6-d387-4782-941c-97833a109212.PNG)
+
+4- contact page has that contact number, email, and address of the restaurant.
+![Capture 6](https://user-images.githubusercontent.com/78663810/181767066-0d191519-dfb7-4587-b709-7d6041d00e10.PNG)
+
+5-if the user is new the user needs to signup if the user has account then the user should login.
+![Capture 4](https://user-images.githubusercontent.com/78663810/181767180-0520192e-35d8-4093-b26d-a8ef914d3da0.PNG)
+![Capture 5](https://user-images.githubusercontent.com/78663810/181767260-34fcde43-0846-4bf9-a474-80775bb98a0a.PNG)
+
+
+
+this website include admin page that control website. 
+this page has dashboard that include number of users, orders, canceled order, foods, revenue generated and more. we get access to this information through database.
