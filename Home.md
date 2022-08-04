@@ -34,7 +34,8 @@ the website includes:
 
 4- contact page has that contact number, email, and address of the restaurant.
 
-![Capture 11](https://user-images.githubusercontent.com/78663810/181780901-d08f8a56-2622-43be-833a-e70ae64655fa.PNG)
+![Capture 25](https://user-images.githubusercontent.com/78663810/182843766-491d1965-2959-432f-b3f3-4d5a49f01e6a.PNG)
+
 
 
 5-if the user is new the user needs to signup if the user has account then the user should login.
